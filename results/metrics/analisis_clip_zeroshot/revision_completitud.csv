@@ -1,0 +1,13 @@
+﻿prompt,semilla,folds_registrados,folds_faltantes,folds_adicionales,completo
+carriles,42,5,,,True
+carriles,123,5,,,True
+carriles,2026,5,,,True
+geometria,42,5,,,True
+geometria,123,5,,,True
+geometria,2026,5,,,True
+minimal,42,5,,,True
+minimal,123,5,,,True
+minimal,2026,5,,,True
+trayectoria,42,5,,,True
+trayectoria,123,5,,,True
+trayectoria,2026,5,,,True

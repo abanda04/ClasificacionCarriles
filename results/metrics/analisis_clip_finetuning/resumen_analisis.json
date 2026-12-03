@@ -1,0 +1,35 @@
+{
+  "modelo": "clip_finetuning",
+  "metodologia": "foundation_model_partial_fine_tuning",
+  "validacion": "stratified_group_kfold",
+  "version_dataset": "0bfcc262f24a",
+  "folds_esperados": 5,
+  "semillas_esperadas": [
+    42,
+    123,
+    2026
+  ],
+  "semillas_observadas": [
+    42,
+    123,
+    2026
+  ],
+  "configuraciones_unicas_completas": 8,
+  "ejecuciones_semilla_configuracion_completas": 24,
+  "folds_completos": 120,
+  "gpu_observadas": [
+    "Tesla T4"
+  ],
+  "mejor_configuracion": {
+    "tasa_aprendizaje": 1e-05,
+    "tamano_lote": 16,
+    "weight_decay": 0.0001,
+    "epocas_maximas": 12,
+    "paciencia": 4,
+    "bloques_descongelados": 2
+  },
+  "mejor_f1_macro_promedio_semillas": 0.8562527671678865,
+  "mejor_f1_macro_desviacion_semillas": 0.00735681632889571,
+  "semillas_completas_mejor": 3,
+  "nota": "Validación cruzada; no incluye evaluación final sobre test."
+}

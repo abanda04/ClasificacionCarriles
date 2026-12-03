@@ -1,0 +1,95 @@
+{
+  "semilla_final": 42,
+  "firma_train": "0bfcc262f24a0536a01341c8052275287aeeb14d40de993a00b092e509770710",
+  "firma_test": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47",
+  "clases": [
+    "recta",
+    "curva"
+  ],
+  "estrategia_epocas": "mediana_redondeada_de_mejor_epoca_en_15_folds",
+  "selecciones": {
+    "ResNet18 · Feature Extraction": {
+      "parametros": {
+        "tasa_aprendizaje": 0.01,
+        "tamano_lote": 32,
+        "weight_decay": 0.001,
+        "epocas_maximas": 12,
+        "paciencia": 4,
+        "tamano_entrada": 224,
+        "aumento_color": false
+      },
+      "epocas_finales": 7,
+      "f1_validacion": 0.832835940981211
+    },
+    "MobileNetV2 · Feature Extraction": {
+      "parametros": {
+        "tasa_aprendizaje": 0.01,
+        "tamano_lote": 32,
+        "weight_decay": 0.0001,
+        "epocas_maximas": 12,
+        "paciencia": 4,
+        "tamano_entrada": 224,
+        "aumento_color": false
+      },
+      "epocas_finales": 7,
+      "f1_validacion": 0.8581717443341786
+    },
+    "CLIP · Zero-Shot": {
+      "parametros": {
+        "prompt": "minimal"
+      },
+      "epocas_finales": null,
+      "f1_validacion": 0.6657532684147277
+    },
+    "CLIP · Linear Probe": {
+      "parametros": {
+        "c": 10.0,
+        "balance_clases": false
+      },
+      "epocas_finales": null,
+      "f1_validacion": 0.7727355679046775
+    },
+    "CLIP · Fine-Tuning": {
+      "parametros": {
+        "tasa_aprendizaje": 1e-05,
+        "tamano_lote": 16,
+        "weight_decay": 0.0001,
+        "epocas_maximas": 12,
+        "paciencia": 4,
+        "bloques_descongelados": 2
+      },
+      "epocas_finales": 9,
+      "f1_validacion": 0.8562527671678865
+    },
+    "ResNet18 · Fine-Tuning": {
+      "parametros": {
+        "tasa_aprendizaje": 1e-05,
+        "tamano_lote": 16,
+        "weight_decay": 0.0001,
+        "epocas_maximas": 12,
+        "paciencia": 4,
+        "tamano_entrada": 224,
+        "bloques_descongelados": 2,
+        "aumento_color": false
+      },
+      "epocas_finales": 8,
+      "f1_validacion": 0.8907430251011635
+    },
+    "MobileNetV2 · Fine-Tuning": {
+      "parametros": {
+        "tasa_aprendizaje": 1e-05,
+        "tamano_lote": 16,
+        "weight_decay": 0.0001,
+        "epocas_maximas": 12,
+        "paciencia": 4,
+        "tamano_entrada": 224,
+        "bloques_descongelados": 2,
+        "aumento_color": false
+      },
+      "epocas_finales": 7,
+      "f1_validacion": 0.7633890649580941
+    }
+  },
+  "version_torch": "2.14.1+cu130",
+  "version_transformers": "4.57.6"
+}

@@ -1,0 +1,217 @@
+﻿enfoque,tasa_aprendizaje,tamano_lote,weight_decay,epocas_maximas,paciencia,tamano_entrada,aumento_color,semilla,filas,folds_observados,folds_faltantes,folds_duplicados,folds_inesperados,motivo,completa,prompt,c,balance_clases,bloques_descongelados
+ResNet18 · Feature Extraction,0.001,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,16.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,32.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,64.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,64.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,16.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,32.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,64.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,64.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,16.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,32.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,64.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,64.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,16.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,32.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,64.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,64.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,16.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,32.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,64.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,64.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,16.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,32.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,64.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,64.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,16.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,32.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,64.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.001,64.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,16.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,32.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,64.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.01,64.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,16.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,32.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,64.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+ResNet18 · Feature Extraction,0.0001,64.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,16.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,32.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,64.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,64.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,16.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,32.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,64.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,64.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,16.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,32.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,64.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,64.0,0.001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,16.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,32.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,64.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,64.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,16.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,32.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,64.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,64.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,16.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,32.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,64.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,64.0,0.001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,16.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,32.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,64.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.001,64.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,16.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,32.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,64.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.01,64.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,16.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,32.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,64.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+MobileNetV2 · Feature Extraction,0.0001,64.0,0.001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,
+CLIP · Zero-Shot,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,geometria,,,
+CLIP · Zero-Shot,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,geometria,,,
+CLIP · Zero-Shot,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,geometria,,,
+CLIP · Zero-Shot,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,carriles,,,
+CLIP · Zero-Shot,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,carriles,,,
+CLIP · Zero-Shot,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,carriles,,,
+CLIP · Zero-Shot,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,trayectoria,,,
+CLIP · Zero-Shot,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,trayectoria,,,
+CLIP · Zero-Shot,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,trayectoria,,,
+CLIP · Zero-Shot,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,minimal,,,
+CLIP · Zero-Shot,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,minimal,,,
+CLIP · Zero-Shot,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,minimal,,,
+CLIP · Linear Probe,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.01,False,
+CLIP · Linear Probe,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.01,True,
+CLIP · Linear Probe,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.1,False,
+CLIP · Linear Probe,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.1,True,
+CLIP · Linear Probe,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,1.0,False,
+CLIP · Linear Probe,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,1.0,True,
+CLIP · Linear Probe,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,10.0,False,
+CLIP · Linear Probe,,,,,,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,10.0,True,
+CLIP · Linear Probe,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.01,False,
+CLIP · Linear Probe,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.01,True,
+CLIP · Linear Probe,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.1,False,
+CLIP · Linear Probe,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.1,True,
+CLIP · Linear Probe,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,1.0,False,
+CLIP · Linear Probe,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,1.0,True,
+CLIP · Linear Probe,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,10.0,False,
+CLIP · Linear Probe,,,,,,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,10.0,True,
+CLIP · Linear Probe,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.01,False,
+CLIP · Linear Probe,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.01,True,
+CLIP · Linear Probe,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.1,False,
+CLIP · Linear Probe,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,0.1,True,
+CLIP · Linear Probe,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,1.0,False,
+CLIP · Linear Probe,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,1.0,True,
+CLIP · Linear Probe,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,10.0,False,
+CLIP · Linear Probe,,,,,,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,10.0,True,
+CLIP · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,,,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,,,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+CLIP · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+CLIP · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,,,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+ResNet18 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+ResNet18 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,42,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,123,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,1e-05,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,1e-05,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,3e-06,16.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0
+MobileNetV2 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,1.0
+MobileNetV2 · Fine-Tuning,3e-06,32.0,0.0001,12.0,4.0,224.0,False,2026,5,"1, 2, 3, 4, 5",,,,ninguno,True,,,,2.0

@@ -1,0 +1,24 @@
+{
+  "total_imagenes": 477,
+  "imagenes_train": 383,
+  "imagenes_test": 94,
+  "porcentaje_train": 80.29,
+  "conteo_clases": {
+    "train": {
+      "recta": 236,
+      "curva": 147
+    },
+    "test": {
+      "recta": 58,
+      "curva": 36
+    }
+  },
+  "imagenes_con_incidencia": 0,
+  "coincidencias_directas_entre_splits": 0,
+  "carpetas_origen_compartidas": 0,
+  "alertas_similitud_visual": 64,
+  "comparacion_visual_ejecutada": true,
+  "advertencias": [
+    "Hay pares visualmente similares que requieren revisión."
+  ]
+}

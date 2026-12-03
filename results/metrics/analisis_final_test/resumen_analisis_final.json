@@ -1,0 +1,10 @@
+{
+  "fecha_analisis": "2026-12-01T22:57:15.697071+00:00",
+  "firma_test": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47",
+  "imagenes_test": 94,
+  "enfoques": 7,
+  "mejor_enfoque_por_f1_macro_test": "CLIP · Fine-Tuning",
+  "f1_macro_mejor_enfoque": 0.8336283185840708,
+  "nota_estadistica": "McNemar exploratorio; pueden existir imágenes correlacionadas por secuencia.",
+  "nota_metodologica": "No se han reajustado configuraciones usando resultados del conjunto test."
+}

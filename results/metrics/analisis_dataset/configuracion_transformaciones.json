@@ -1,0 +1,9 @@
+{
+  "tamano_entrada": 224,
+  "normalizacion": "ImageNet",
+  "brightness": 0.12,
+  "contrast": 0.12,
+  "saturation": 0.1,
+  "volteo_horizontal": false,
+  "nota": "Los aumentos son solo de entrenamiento; no se aplican a test."
+}

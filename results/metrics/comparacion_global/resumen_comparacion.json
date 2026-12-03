@@ -1,0 +1,92 @@
+{
+  "objetivo": "comparacion_global_validacion_cruzada",
+  "cantidad_enfoques": 7,
+  "semillas_esperadas": [
+    42,
+    123,
+    2026
+  ],
+  "numero_folds_esperado": 5,
+  "firmas_dataset": [
+    {
+      "enfoque": "ResNet18 · Feature Extraction",
+      "firma_train": "0bfcc262f24a0536a01341c8052275287aeeb14d40de993a00b092e509770710",
+      "firma_test": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47"
+    },
+    {
+      "enfoque": "MobileNetV2 · Feature Extraction",
+      "firma_train": "0bfcc262f24a0536a01341c8052275287aeeb14d40de993a00b092e509770710",
+      "firma_test": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47"
+    },
+    {
+      "enfoque": "CLIP · Zero-Shot",
+      "firma_train": "0bfcc262f24a0536a01341c8052275287aeeb14d40de993a00b092e509770710",
+      "firma_test": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47"
+    },
+    {
+      "enfoque": "CLIP · Linear Probe",
+      "firma_train": "0bfcc262f24a0536a01341c8052275287aeeb14d40de993a00b092e509770710",
+      "firma_test": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47"
+    },
+    {
+      "enfoque": "CLIP · Fine-Tuning",
+      "firma_train": "0bfcc262f24a0536a01341c8052275287aeeb14d40de993a00b092e509770710",
+      "firma_test": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47"
+    },
+    {
+      "enfoque": "ResNet18 · Fine-Tuning",
+      "firma_train": "0bfcc262f24a0536a01341c8052275287aeeb14d40de993a00b092e509770710",
+      "firma_test": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47"
+    },
+    {
+      "enfoque": "MobileNetV2 · Fine-Tuning",
+      "firma_train": "0bfcc262f24a0536a01341c8052275287aeeb14d40de993a00b092e509770710",
+      "firma_test": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47"
+    }
+  ],
+  "mejores_configuraciones": [
+    {
+      "enfoque": "ResNet18 · Fine-Tuning",
+      "f1_macro_promedio": 0.8907430251011635,
+      "f1_macro_desviacion_semillas": 0.007188921834442848,
+      "configuracion": "{\"tasa_aprendizaje\": 1e-05, \"tamano_lote\": 16, \"weight_decay\": 0.0001, \"epocas_maximas\": 12, \"paciencia\": 4, \"tamano_entrada\": 224, \"bloques_descongelados\": 2, \"aumento_color\": false}"
+    },
+    {
+      "enfoque": "MobileNetV2 · Feature Extraction",
+      "f1_macro_promedio": 0.8581717443341786,
+      "f1_macro_desviacion_semillas": 0.007330599402763011,
+      "configuracion": "{\"tasa_aprendizaje\": 0.01, \"tamano_lote\": 32, \"weight_decay\": 0.0001, \"epocas_maximas\": 12, \"paciencia\": 4, \"tamano_entrada\": 224, \"aumento_color\": false}"
+    },
+    {
+      "enfoque": "CLIP · Fine-Tuning",
+      "f1_macro_promedio": 0.8562527671678865,
+      "f1_macro_desviacion_semillas": 0.007356816328895702,
+      "configuracion": "{\"tasa_aprendizaje\": 1e-05, \"tamano_lote\": 16.0, \"weight_decay\": 0.0001, \"epocas_maximas\": 12.0, \"paciencia\": 4.0, \"bloques_descongelados\": 2.0}"
+    },
+    {
+      "enfoque": "ResNet18 · Feature Extraction",
+      "f1_macro_promedio": 0.832835940981211,
+      "f1_macro_desviacion_semillas": 0.017720071809818327,
+      "configuracion": "{\"tasa_aprendizaje\": 0.01, \"tamano_lote\": 32, \"weight_decay\": 0.001, \"epocas_maximas\": 12, \"paciencia\": 4, \"tamano_entrada\": 224, \"aumento_color\": false}"
+    },
+    {
+      "enfoque": "CLIP · Linear Probe",
+      "f1_macro_promedio": 0.7727355679046775,
+      "f1_macro_desviacion_semillas": 0.0035079125958341747,
+      "configuracion": "{\"c\": 10.0, \"balance_clases\": false}"
+    },
+    {
+      "enfoque": "MobileNetV2 · Fine-Tuning",
+      "f1_macro_promedio": 0.7633890649580941,
+      "f1_macro_desviacion_semillas": 0.012831566578761689,
+      "configuracion": "{\"tasa_aprendizaje\": 1e-05, \"tamano_lote\": 16, \"weight_decay\": 0.0001, \"epocas_maximas\": 12, \"paciencia\": 4, \"tamano_entrada\": 224, \"bloques_descongelados\": 2, \"aumento_color\": false}"
+    },
+    {
+      "enfoque": "CLIP · Zero-Shot",
+      "f1_macro_promedio": 0.6657532684147277,
+      "f1_macro_desviacion_semillas": 0.00021035096148467358,
+      "configuracion": "{\"prompt\": \"minimal\"}"
+    }
+  ],
+  "nota": "Los resultados corresponden a validacion cruzada sobre train. No constituyen evaluacion final de test. La seleccion de la mejor configuracion sobre estos mismos folds produce estimaciones de validacion optimistas; la comparacion final debe hacerse con test reservado."
+}

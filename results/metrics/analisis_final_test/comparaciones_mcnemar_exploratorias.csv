@@ -1,0 +1,22 @@
+﻿enfoque_a,enfoque_b,solo_a_correcto,solo_b_correcto,discordantes,p_mcnemar_exacto_exploratorio
+ResNet18 · Feature Extraction,MobileNetV2 · Feature Extraction,11,12,23,1.0
+ResNet18 · Feature Extraction,CLIP · Zero-Shot,29,9,38,0.0016580525261815637
+ResNet18 · Feature Extraction,CLIP · Linear Probe,13,9,22,0.5234670639038086
+ResNet18 · Feature Extraction,CLIP · Fine-Tuning,9,15,24,0.30745625495910645
+ResNet18 · Feature Extraction,ResNet18 · Fine-Tuning,2,8,10,0.109375
+ResNet18 · Feature Extraction,MobileNetV2 · Fine-Tuning,22,7,29,0.008130058646202087
+MobileNetV2 · Feature Extraction,CLIP · Zero-Shot,25,4,29,0.00010371580719947815
+MobileNetV2 · Feature Extraction,CLIP · Linear Probe,13,8,21,0.38331031799316406
+MobileNetV2 · Feature Extraction,CLIP · Fine-Tuning,4,9,13,0.266845703125
+MobileNetV2 · Feature Extraction,ResNet18 · Fine-Tuning,4,9,13,0.266845703125
+MobileNetV2 · Feature Extraction,MobileNetV2 · Fine-Tuning,18,2,20,0.0004024505615234375
+CLIP · Zero-Shot,CLIP · Linear Probe,4,20,24,0.001543879508972168
+CLIP · Zero-Shot,CLIP · Fine-Tuning,4,30,34,6.16488978266716e-06
+CLIP · Zero-Shot,ResNet18 · Fine-Tuning,3,29,32,2.5560148060321808e-06
+CLIP · Zero-Shot,MobileNetV2 · Fine-Tuning,7,12,19,0.359283447265625
+CLIP · Linear Probe,CLIP · Fine-Tuning,4,14,18,0.0308837890625
+CLIP · Linear Probe,ResNet18 · Fine-Tuning,4,14,18,0.0308837890625
+CLIP · Linear Probe,MobileNetV2 · Fine-Tuning,15,4,19,0.0192108154296875
+CLIP · Fine-Tuning,ResNet18 · Fine-Tuning,7,7,14,1.0
+CLIP · Fine-Tuning,MobileNetV2 · Fine-Tuning,25,4,29,0.00010371580719947815
+ResNet18 · Fine-Tuning,MobileNetV2 · Fine-Tuning,23,2,25,1.9431114196777344e-05

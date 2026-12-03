@@ -1,0 +1,27 @@
+{
+  "modelo": "clip_linearprobe",
+  "modelo_fundacional": "openai/clip-vit-base-patch32",
+  "estrategia": "foundation_model_congelado_linear_probe",
+  "metrica_principal": "val_f1_macro",
+  "version_dataset": "0bfcc262f24a",
+  "firma_train": "0bfcc262f24a0536a01341c8052275287aeeb14d40de993a00b092e509770710",
+  "firma_test": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47",
+  "semillas_esperadas": [
+    42,
+    123,
+    2026
+  ],
+  "folds_esperados": 5,
+  "configuraciones_completas": 8,
+  "configuraciones_presentes": 8,
+  "resultado_provisional": false,
+  "mejor_c": 10.0,
+  "mejor_balance_clases": false,
+  "mejor_f1_macro_promedio": 0.7727355679046775,
+  "mejor_f1_recta_promedio": 0.8330233018361352,
+  "mejor_f1_curva_promedio": 0.7124478339732198,
+  "gpus_registradas": [
+    "Tesla T4"
+  ],
+  "evaluacion_test": "no_realizada"
+}

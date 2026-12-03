@@ -1,0 +1,25 @@
+﻿c,balance_clases,semilla,folds_presentes,folds_faltantes,folds_fuera_de_rango,folds_completados,completo
+0.01,False,42,"1, 2, 3, 4, 5",,,5,True
+0.01,False,123,"1, 2, 3, 4, 5",,,5,True
+0.01,False,2026,"1, 2, 3, 4, 5",,,5,True
+0.01,True,42,"1, 2, 3, 4, 5",,,5,True
+0.01,True,123,"1, 2, 3, 4, 5",,,5,True
+0.01,True,2026,"1, 2, 3, 4, 5",,,5,True
+0.1,False,42,"1, 2, 3, 4, 5",,,5,True
+0.1,False,123,"1, 2, 3, 4, 5",,,5,True
+0.1,False,2026,"1, 2, 3, 4, 5",,,5,True
+0.1,True,42,"1, 2, 3, 4, 5",,,5,True
+0.1,True,123,"1, 2, 3, 4, 5",,,5,True
+0.1,True,2026,"1, 2, 3, 4, 5",,,5,True
+1.0,False,42,"1, 2, 3, 4, 5",,,5,True
+1.0,False,123,"1, 2, 3, 4, 5",,,5,True
+1.0,False,2026,"1, 2, 3, 4, 5",,,5,True
+1.0,True,42,"1, 2, 3, 4, 5",,,5,True
+1.0,True,123,"1, 2, 3, 4, 5",,,5,True
+1.0,True,2026,"1, 2, 3, 4, 5",,,5,True
+10.0,False,42,"1, 2, 3, 4, 5",,,5,True
+10.0,False,123,"1, 2, 3, 4, 5",,,5,True
+10.0,False,2026,"1, 2, 3, 4, 5",,,5,True
+10.0,True,42,"1, 2, 3, 4, 5",,,5,True
+10.0,True,123,"1, 2, 3, 4, 5",,,5,True
+10.0,True,2026,"1, 2, 3, 4, 5",,,5,True

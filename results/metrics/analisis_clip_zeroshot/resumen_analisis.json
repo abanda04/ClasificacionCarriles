@@ -1,0 +1,25 @@
+{
+  "modelo": "openai/clip-vit-base-patch32",
+  "metodologia": "zero_shot_clasificacion_imagen_texto",
+  "version_dataset_train": "0bfcc262f24a0536a01341c8052275287aeeb14d40de993a00b092e509770710",
+  "version_dataset_test_reservado": "8e25379a118318aa317c8c935e5be0e59e89bc43658351586550d5ba47e03e47",
+  "semillas_esperadas": [
+    42,
+    123,
+    2026
+  ],
+  "numero_folds_esperado": 5,
+  "prompts_completos": [
+    "carriles",
+    "geometria",
+    "minimal",
+    "trayectoria"
+  ],
+  "mejor_prompt": "minimal",
+  "texto_recta": "A straight road.",
+  "texto_curva": "A curved road.",
+  "f1_macro_promedio": 0.6657532684147277,
+  "f1_macro_desviacion_entre_semillas": 0.00021035096148467358,
+  "accuracy_promedio": 0.6839371155160628,
+  "test_evaluado_en_este_analisis": false
+}

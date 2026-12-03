@@ -1,0 +1,8 @@
+﻿enfoque,gpu,segundos_entrenamiento_o_ajuste,segundos_extraccion_compartida,segundos_inferencia_compartida,advertencia
+ResNet18 · Fine-Tuning,Tesla T4,555.1170000000001,,,Suma de entrenamientos de 15 folds
+MobileNetV2 · Feature Extraction,Tesla T4,704.1340000000001,,,Suma de entrenamientos de 15 folds
+CLIP · Fine-Tuning,Tesla T4,1539.0079999999998,,,Suma de entrenamientos de 15 folds
+ResNet18 · Feature Extraction,Tesla T4,630.09,,,Suma de entrenamientos de 15 folds
+CLIP · Linear Probe,Tesla T4,0.174,302.6061,,La extracción compartida no se suma por fold
+MobileNetV2 · Fine-Tuning,Tesla T4,539.06,,,Suma de entrenamientos de 15 folds
+CLIP · Zero-Shot,Tesla T4,,,39.7064,No comparable directamente con entrenamiento: inferencia compartida

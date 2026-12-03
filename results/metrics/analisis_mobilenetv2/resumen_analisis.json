@@ -1,0 +1,33 @@
+{
+  "modelo": "mobilenetv2",
+  "metodologia": "transfer_learning_feature_extraction",
+  "validacion": "stratified_group_kfold",
+  "version_dataset": "0bfcc262f24a",
+  "folds_esperados": 5,
+  "semillas_esperadas": [
+    42,
+    123,
+    2026
+  ],
+  "semillas_observadas": [
+    42,
+    123,
+    2026
+  ],
+  "configuraciones_unicas_completas": 18,
+  "ejecuciones_semilla_configuracion_completas": 54,
+  "folds_completos": 270,
+  "mejor_configuracion": {
+    "tasa_aprendizaje": 0.01,
+    "tamano_lote": 32,
+    "weight_decay": 0.0001,
+    "epocas_maximas": 12,
+    "paciencia": 4,
+    "tamano_entrada": 224,
+    "aumento_color": false
+  },
+  "mejor_f1_macro_promedio_semillas": 0.8581717443341788,
+  "mejor_f1_macro_desviacion_semillas": 0.007330599402762851,
+  "semillas_completas_mejor": 3,
+  "nota": "Validación cruzada; no incluye evaluación final sobre test."
+}
